@@ -25,3 +25,6 @@
   fix();
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fix);
 })();
+
+/* Saudia's own mark is white artwork, so its tile uses the brand background instead of white. */
+(function(){var st=document.createElement("style");st.textContent='.aflg:has(img[alt="Saudia"]),.aflg:has(img[alt="Saudia AlFursan"]){background:#192518!important;border-color:#192518}';document.head.appendChild(st);})();
